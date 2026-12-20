@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://86usmannazar-seo.github.io/ezitech-erp-practice/sitemap.xml
