@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PAGE_TITLE — Ezitech ERP Practice</title>
+  <meta name="description" content="Sample practice page for Ezitech ERP and Inventory Management System baseline testing.">
+</head>
+<body>
+  <header>
+    <h1>PAGE_TITLE</h1>
+    <p><strong>Sample Data Notice:</strong> Generated sample data only; no real customer information.</p>
+    <nav>
+      <a href="index.html">Home</a> |
+      <a href="erp-overview.html">ERP Overview</a> |
+      <a href="inventory-system.html">Inventory System</a> |
+      <a href="pricing.html">Pricing</a> |
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <p>Sample content for SEO baseline and restructure tracking.</p>
+  </main>
+</body>
+</html>
